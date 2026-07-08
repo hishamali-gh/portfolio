@@ -101,12 +101,37 @@ body {
   color: var(--text-bright);
 }
 
-/* Hero Section */
-.hero-section {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 96px 24px 64px;
+/* ── Monochromatic Top-Center Spotlight Aura ── */
+.ambient-glow {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: 100%;
+  max-width: 1400px;
+  height: 550px;
+  background: radial-gradient(
+    circle 450px at 50% 0px, 
+    rgba(255, 255, 255, 0.05) 0%, 
+    rgba(255, 255, 255, 0.01) 50%, 
+    transparent 80%
+  );
+  pointer-events: none;
+  z-index: 0; /* Keep behind text but above body bg */
+}
+
+/* ── Centered Hero Layout ── */
+.hero-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 120px 24px 80px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center horizontally */
+  text-align: center;  /* Center text */
+  position: relative;
+  z-index: 1;
 }
 
 .hero-label {
@@ -115,33 +140,77 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--text-dim);
-  margin-bottom: 20px;
-  display: flex;
+  margin-bottom: 24px;
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+  padding: 4px 12px;
+  border-radius: 99px; /* Pill pill badge */
 }
 
+/* Remove the pseudo-line prefix to match the pill badge style */
 .hero-label::before {
-  content: '';
-  width: 16px;
-  height: 1px;
-  background: var(--text-dim);
+  content: none;
 }
 
 .hero-title {
-  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
   font-weight: 500;
   color: var(--text-bright);
-  letter-spacing: -0.03em;
-  line-height: 1.15;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
   margin-bottom: 24px;
-  max-width: 700px;
 }
 
 .hero-profile {
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   line-height: 1.6;
   color: var(--text);
-  max-width: 580px;
-  margin-bottom: 32px;
+  max-width: 620px;
+  margin-bottom: 40px;
+}
+
+/* ── Interactive CTA Buttons ── */
+.cta-group {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  font-family: var(--sans);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--text-bright);
+  color: var(--bg);
+  border: 1px solid var(--text-bright);
+}
+
+.btn-primary:hover {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-bright);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--border-bright);
 }
