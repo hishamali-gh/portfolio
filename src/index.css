@@ -101,23 +101,22 @@ body {
   color: var(--text-bright);
 }
 
-/* ── Monochromatic Top-Center Spotlight Aura ── */
+/* ── Monochromatic Blue/Aqua Spotlight Aura ── */
 .ambient-glow {
   position: absolute;
   top: 0;
   left: 50%;
   transform: translateX(-50%);
-  width: 100%;
-  max-width: 1400px;
-  height: 550px;
+  width: 100vw;
+  height: 650px;
   background: radial-gradient(
-    circle 450px at 50% 0px, 
-    rgba(255, 255, 255, 0.05) 0%, 
-    rgba(255, 255, 255, 0.01) 50%, 
+    circle 700px at 50% 0px,
+    rgba(0, 229, 255, 0.07) 0%,
+    rgba(0, 119, 182, 0.02) 40%,
     transparent 80%
   );
   pointer-events: none;
-  z-index: 0; /* Keep behind text but above body bg */
+  z-index: 0;
 }
 
 /* ── Centered Hero Layout ── */
