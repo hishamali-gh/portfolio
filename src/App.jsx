@@ -12,12 +12,12 @@ export default function App() {
         <div className="nav-container">
           <a href="#about" className="nav-logo">
             <span className="nav-status-dot" />
-            hishamali.dev
+            Hisham Ali
           </a>
           <div className="nav-links">
-            <a href="#console" className="nav-link">console</a>
-            <a href="#specs" className="nav-link">specs</a>
-            <a href="#workspace" className="nav-link">workspace</a>
+            <a href="#profile" className="nav-link">profile</a>
+            <a href="#projects" className="nav-link">projects</a>
+            <a href="#experience" className="nav-link">experience</a>
           </div>
         </div>
       </nav>
@@ -31,7 +31,7 @@ export default function App() {
           </div>
           
           <h1 className="hero-title">
-            Designing systems that run with absolute precision.
+            Frontend, backend, everything in between.
           </h1>
           
           <p className="hero-profile">

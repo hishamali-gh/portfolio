@@ -6,9 +6,9 @@
   --surface-2: #121212;
   --border: #1f1f1f;
   --border-bright: #333333;
-  --text: #888888;
-  --text-bright: #ffffff;
-  --text-dim: #444444;
+  --text: #74787f;
+  --text-bright: #e6e8eb;
+  --text-dim: #50555f;
   --accent: #ffffff;
   --accent-bg: rgba(255, 255, 255, 0.05);
   --accent-border: rgba(255, 255, 255, 0.15);
@@ -157,10 +157,14 @@ body {
 .hero-title {
   font-size: clamp(2.4rem, 6vw, 4.2rem);
   font-weight: 500;
-  color: var(--text-bright);
   letter-spacing: -0.04em;
   line-height: 1.1;
   margin-bottom: 24px;
+  
+  /* Text gradient clip */
+  background: linear-gradient(150deg, #ffffff 50%, var(--text) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .hero-profile {
