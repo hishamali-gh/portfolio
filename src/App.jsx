@@ -27,7 +27,7 @@ export default function App() {
         <section className="hero-section">
           {/* Pill status badge */}
           <div className="hero-label">
-            ● system_active
+            ● server_running
           </div>
           
           <h1 className="hero-title">
